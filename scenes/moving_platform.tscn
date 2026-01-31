@@ -1,11 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://dls1cs1ka5a3g"]
+[gd_scene load_steps=4 format=3 uid="uid://dls1cs1ka5a3g"]
 
-[ext_resource type="Texture2D" uid="uid://bbpftfcwiaeto" path="res://assets/sprites/platforms.png" id="1_ms375"]
 [ext_resource type="Script" uid="uid://64wi5w7bqte0" path="res://scripts/moving_platform.gd" id="2_1tdcd"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_1tdcd"]
-atlas = ExtResource("1_ms375")
-region = Rect2(16, 32, 32, 9)
+[ext_resource type="Texture2D" uid="uid://cmkevlgevmjua" path="res://resources/spr_moving_platform.tres" id="2_mb26n"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mb26n"]
 size = Vector2(32, 8)
@@ -14,7 +10,7 @@ size = Vector2(32, 8)
 script = ExtResource("2_1tdcd")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-texture = SubResource("AtlasTexture_1tdcd")
+texture = ExtResource("2_mb26n")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_mb26n")
